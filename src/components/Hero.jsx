@@ -5,7 +5,6 @@ import { motion } from 'framer-motion';
 const Hero = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const images = [
-        "/images/herobanner.jpg",
         "/images/IMG_4562.jpg",
         "/images/IMG_4564.jpg",
     ];
