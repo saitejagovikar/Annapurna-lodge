@@ -5,8 +5,8 @@ import { motion } from 'framer-motion';
 const Hero = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const images = [
-        "/images/IMG_4562.jpg",
-        "/images/IMG_4564.jpg",
+        "/images/Screenshot 2026-02-06 at 11.00.10 AM.png",
+        "/images/Screenshot 2026-02-06 at 11.00.35 AM.png",
     ];
 
     useEffect(() => {
@@ -41,6 +41,10 @@ const Hero = () => {
             <div className="relative z-10 h-full w-full flex flex-col justify-end pb-32 pt-24 px-4 text-center">
                 {/* Text Section */}
                 <div className="animate-in fade-in zoom-in duration-1000 delay-300 mb-10">
+                    <div className="inline-flex items-center gap-2 bg-red-600/90 backdrop-blur-sm text-white px-4 py-1.5 rounded-full text-sm font-bold mb-6 mx-auto uppercase tracking-widest shadow-lg shadow-red-900/20">
+                        <MapPin size={14} className="animate-pulse" />
+                        In Heart of the City
+                    </div>
                     <h1 className="text-5xl md:text-8xl font-extrabold text-white mb-6 leading-none tracking-tight font-jakarta">
                         Budget Stay in{' '}
                         <span className="relative inline-block px-4 py-0 transform -rotate-1 md:rotate-0 md:px-0 overflow-hidden md:inline">

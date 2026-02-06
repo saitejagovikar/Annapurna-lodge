@@ -1,0 +1,25 @@
+{
+    "short_name": "CityCentral",
+    "name": "City Central Lodge Huzurabad",
+    "icons": [
+        {
+            "src": "favicon.ico",
+            "sizes": "64x64 32x32 24x24 16x16",
+            "type": "image/x-icon"
+        },
+        {
+            "src": "/images/Screenshot 2026-02-06 at 11.00.10 AM.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/images/Screenshot 2026-02-06 at 11.00.10 AM.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ],
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#dc2626",
+    "background_color": "#ffffff"
+}

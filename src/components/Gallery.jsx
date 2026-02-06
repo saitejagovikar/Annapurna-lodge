@@ -2,11 +2,11 @@ import React from 'react';
 
 const Gallery = () => {
     const images = [
-        { url: "/images/IMG_4562.jpg", span: "md:col-span-2 md:row-span-2" },
-        { url: "/images/IMG_4563.jpg", span: "" },
-        { url: "/images/IMG_4564.jpg", span: "" },
-        { url: "/images/IMG_4565.jpg", span: "md:col-span-2" },
-        { url: "/images/IMG_4566.jpg", span: "" },
+        { url: "/images/Screenshot 2026-02-06 at 11.00.10 AM.png", span: "md:col-span-2 md:row-span-2" },
+        { url: "/images/Screenshot 2026-02-06 at 11.00.35 AM.png", span: "" },
+        { url: "/images/Screenshot 2026-02-06 at 11.01.16 AM.png", span: "" },
+        { url: "/images/Screenshot 2026-02-06 at 11.01.36 AM.png", span: "md:col-span-2" },
+        { url: "/images/Screenshot 2026-02-06 at 11.02.07 AM.png", span: "" },
     ];
 
     return (
@@ -25,7 +25,7 @@ const Gallery = () => {
                         >
                             <img
                                 src={img.url}
-                                alt={`Viceroy Lodge Gallery - Exterior and Interior View ${index + 1}`}
+                                alt={`City Central Lodge Gallery - Exterior and Interior View ${index + 1}`}
                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                             />
                             <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-all duration-500" />
