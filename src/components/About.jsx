@@ -9,7 +9,7 @@ const About = () => {
                         <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl">
                             <img
                                 src="/images/Screenshot 2026-02-06 at 11.00.10 AM.png"
-                                alt="About City Central Lodge"
+                                alt="About Annapurna Lodge"
                                 className="w-full h-[500px] object-cover"
                             />
                         </div>
@@ -21,10 +21,10 @@ const About = () => {
                         <h2 className="text-red-600 font-bold tracking-widest uppercase mb-3">Our Story</h2>
                         <h3 className="text-4xl font-bold text-slate-900 mb-6">A Legacy of Comfort & Peace</h3>
                         <p className="text-slate-600 text-lg leading-relaxed mb-6">
-                            <span className="font-bold text-red-600">City Central Lodge</span> was established with a simple vision: to create a sanctuary where luxury meets serenity. Nestled <span className="underline decoration-red-500 decoration-2 underline-offset-4 font-semibold">in the heart of the city</span>, we offer an intimate experience with only two meticulously maintained rooms, ensuring personalized attention for every guest.
+                            <span className="font-bold text-red-600">Annapurna Lodge</span> was established with a simple vision: to create a sanctuary where luxury meets serenity. Nestled <span className="underline decoration-red-500 decoration-2 underline-offset-4 font-semibold">in the heart of the city</span>, we offer an intimate experience with only two meticulously maintained rooms, ensuring personalized attention for every guest.
                         </p>
                         <p className="text-slate-600 text-lg leading-relaxed mb-8">
-                            Whether you're visiting for business or leisure, our boutique approach allows us to focus on what truly matters—your comfort and peace of mind. Experience the difference of a stay where you're not just a guest, but a valued member of the <span className="font-bold text-red-600">City Central</span> family.
+                            Whether you're visiting for business or leisure, our boutique approach allows us to focus on what truly matters—your comfort and peace of mind. Experience the difference of a stay where you're not just a guest, but a valued member of the <span className="font-bold text-red-600">Annapurna</span> family.
                         </p>
                         <div className="flex gap-8">
                             <div>

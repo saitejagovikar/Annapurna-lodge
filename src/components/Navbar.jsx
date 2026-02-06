@@ -24,7 +24,7 @@ const Navbar = () => {
         { name: 'Contact', href: '#contact' },
     ];
 
-    const whatsappUrl = "https://wa.me/91XXXXXXXXXX?text=Hello%20I%20want%20to%20book%20a%20room%20at%20City%20Central%20Lodge";
+    const whatsappUrl = "https://wa.me/91XXXXXXXXXX?text=Hello%20I%20want%20to%20book%20a%20room%20at%20Annapurna%20Lodge";
 
     return (
         <nav className={`fixed inset-x-0 z-50 transition-all duration-300 ${isScrolled || isOpen ? 'bg-white shadow-lg py-3' : 'bg-transparent py-5'}`}>
@@ -32,7 +32,7 @@ const Navbar = () => {
                 <div className="flex justify-between items-center">
                     <div className="flex-shrink-0">
                         <h1 className={`text-2xl font-bold tracking-tight font-jakarta ${isScrolled || isOpen ? 'text-slate-900' : 'text-white'}`}>
-                            City Central Lodge
+                            Annapurna Lodge
                         </h1>
                     </div>
 

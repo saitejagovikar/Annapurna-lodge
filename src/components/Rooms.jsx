@@ -1,43 +1,14 @@
-import React, { useState, useEffect, useRef } from "react";
-import {
-    Wifi,
-    Tv,
-    Coffee,
-    ChevronLeft,
-    ChevronRight,
-} from "lucide-react";
+import React from "react";
+import { Wifi, Tv, Coffee } from "lucide-react";
 
-/* ================= SLIDER ================= */
-
-const RoomImageSlider = ({ images, price }) => {
-    const [index, setIndex] = useState(0);
-    const timer = useRef(null);
-
-    useEffect(() => {
-        timer.current = setTimeout(() => {
-            setIndex((p) => (p === images.length - 1 ? 0 : p + 1));
-        }, 4000);
-        return () => clearTimeout(timer.current);
-    }, [index]);
-
+const RoomImage = ({ image, price }) => {
     return (
         <div className="relative h-52 sm:h-60 lg:h-72 overflow-hidden rounded-t-2xl">
-
-            {/* Images */}
-            <div
-                className="flex h-full transition-transform duration-700"
-                style={{ transform: `translateX(-${index * 100}%)` }}
-            >
-                {images.map((img, i) => (
-                    <img
-                        key={i}
-                        src={img}
-                        className="w-full h-full object-cover flex-shrink-0"
-                        alt="room"
-                    />
-                ))}
-            </div>
-
+            <img
+                src={image}
+                className="w-full h-full object-cover"
+                alt="room"
+            />
             {/* Gradient */}
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
 
@@ -45,21 +16,6 @@ const RoomImageSlider = ({ images, price }) => {
             <div className="absolute top-3 right-3 bg-white/90 px-3 py-1 rounded-full text-xs sm:text-sm font-bold">
                 {price}/night
             </div>
-
-            {/* Arrows (desktop only) */}
-            <button
-                onClick={() => setIndex(index === 0 ? images.length - 1 : index - 1)}
-                className="hidden lg:block absolute left-3 top-1/2 -translate-y-1/2 bg-black/40 text-white p-2 rounded-full"
-            >
-                <ChevronLeft size={18} />
-            </button>
-
-            <button
-                onClick={() => setIndex(index === images.length - 1 ? 0 : index + 1)}
-                className="hidden lg:block absolute right-3 top-1/2 -translate-y-1/2 bg-black/40 text-white p-2 rounded-full"
-            >
-                <ChevronRight size={18} />
-            </button>
         </div>
     );
 };
@@ -76,9 +32,7 @@ export default function Rooms() {
             name: "Premium AC Room",
             price: "₹1,800",
             images: [
-                "/images/Screenshot 2026-02-06 at 11.01.16 AM.png",
-                "/images/Screenshot 2026-02-06 at 11.01.36 AM.png",
-                "/images/Screenshot 2026-02-06 at 11.02.07 AM.png",
+                "/images/Screenshot 2026-02-06 at 11.22.31 AM.png",
             ],
             features: ["King Bed", "Air Conditioning", "Smart TV", "Wardrobe"],
         },
@@ -87,9 +41,7 @@ export default function Rooms() {
             name: "Comfort Non-AC Room",
             price: "₹1,200",
             images: [
-                "/images/Screenshot 2026-02-06 at 11.00.10 AM.png",
-                "/images/Screenshot 2026-02-06 at 11.00.35 AM.png",
-                "/images/Screenshot 2026-02-06 at 11.01.16 AM.png",
+                "/images/Screenshot 2026-02-06 at 11.21.35 AM.png",
             ],
             features: ["King Bed", "Ceiling Fan", "Smart TV", "Wardrobe"],
         },
@@ -120,8 +72,8 @@ export default function Rooms() {
                             key={room.id}
                             className="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition"
                         >
-                            <RoomImageSlider
-                                images={room.images}
+                            <RoomImage
+                                image={room.images[0]}
                                 price={room.price}
                             />
 

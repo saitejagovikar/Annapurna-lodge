@@ -2,11 +2,12 @@ import React from 'react';
 
 const Gallery = () => {
     const images = [
-        { url: "/images/Screenshot 2026-02-06 at 11.00.10 AM.png", span: "md:col-span-2 md:row-span-2" },
-        { url: "/images/Screenshot 2026-02-06 at 11.00.35 AM.png", span: "" },
-        { url: "/images/Screenshot 2026-02-06 at 11.01.16 AM.png", span: "" },
-        { url: "/images/Screenshot 2026-02-06 at 11.01.36 AM.png", span: "md:col-span-2" },
-        { url: "/images/Screenshot 2026-02-06 at 11.02.07 AM.png", span: "" },
+        { url: "/images/Screenshot 2026-02-06 at 11.21.35 AM.png", span: "md:col-span-2 md:row-span-2" },
+        { url: "/images/Screenshot 2026-02-06 at 11.21.43 AM.png", span: "" },
+        { url: "/images/Screenshot 2026-02-06 at 11.21.55 AM.png", span: "" },
+        { url: "/images/Screenshot 2026-02-06 at 11.22.08 AM.png", span: "md:col-span-2" },
+        { url: "/images/Screenshot 2026-02-06 at 11.22.31 AM.png", span: "" },
+        { url: "/images/front.png", span: "" },
     ];
 
     return (
@@ -25,7 +26,7 @@ const Gallery = () => {
                         >
                             <img
                                 src={img.url}
-                                alt={`City Central Lodge Gallery - Exterior and Interior View ${index + 1}`}
+                                alt={`Annapurna Lodge Gallery - Exterior and Interior View ${index + 1}`}
                                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                             />
                             <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-all duration-500" />
